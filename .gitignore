@@ -1,0 +1,15 @@
+# Local and generated files
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.db
+*.sqlite
+*.sqlite3
+*.jks
+*.keystore
+.env
+.env.*
